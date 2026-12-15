@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dipp Coastline Data - Bytehood Ltd</title>
+<meta name="description" content="The simplified coastlines drawn in Dipp, shared under the Open Database Licence.">
+<link rel="canonical" href="https://bytehood.com/data/dipp-coastlines">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#14183d;--soft:#555b85;--card:#eef1fd;--link:#2f48f0}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1030;--ink:#f4f5ff;--soft:#b9bfec;--card:#1a1f4d;--link:#9db0ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Helvetica Neue",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:680px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:34px;line-height:1.15;margin:0 0 8px}
+h2{font-size:21px;line-height:1.3;margin:36px 0 8px}
+p,ul{margin:0 0 14px}
+ul{padding-left:22px}
+li{margin-bottom:6px}
+a{color:var(--link)}
+.date,footer{color:var(--soft)}
+.short{background:var(--card);border-radius:20px;padding:20px 22px 8px;margin:28px 0}
+.short h2{margin-top:0}
+footer{margin-top:48px;font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<h1>Dipp Coastline Data</h1>
+<p class="date">Last updated 15 December 2026</p>
+<p>Dipp, the pool swimming challenge for iPhone, draws a map of each sea crossing. The coastlines on those maps come from
+<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>. We simplified them for a poster-style map, and we share
+the result here under the same licence.</p>
+
+<h2>Download</h2>
+<p><a href="/data/dipp-coastlines.geojson">dipp-coastlines.geojson</a> (GeoJSON, about 37 KB)</p>
+<p>It has one feature per crossing, each a set of land shapes:</p>
+<ul>
+<li><strong>channel</strong>: the Strait of Dover, from Dover to Cap Gris-Nez</li>
+<li><strong>gibraltar</strong>: the Strait of Gibraltar, from Tarifa to Punta Cires</li>
+<li><strong>alcatraz</strong>: San Francisco Bay, from Alcatraz to Aquatic Park</li>
+</ul>
+
+<h2>How it was made</h2>
+<p>We took the OpenStreetMap coastline (<code>natural=coastline</code>) inside a box around each crossing and turned it into
+land shapes. Small islands are left out, and piers and harbour walls thinner than about 130 metres (35 metres around San
+Francisco) are removed. The shapes are then simplified. They are good for a picture, not for navigation.</p>
+
+<h2>Licence</h2>
+<p>Map data © OpenStreetMap contributors. This data is available under the
+<a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database Licence (ODbL) 1.0</a>. You may copy, share and
+adapt it, as long as you credit OpenStreetMap and share your adaptations under the same licence.</p>
+
+<footer>&copy; 2026 Bytehood Ltd &middot; <a href="/privacy/dipp">Dipp privacy policy</a> &middot; <a href="/">bytehood.com</a></footer>
+</main>
+</body>
+</html>
