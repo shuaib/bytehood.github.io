@@ -34,7 +34,7 @@ footer{margin-top:48px;font-size:15px}
 the result here under the same licence.</p>
 
 <h2>Download</h2>
-<p><a href="/data/dipp-coastlines.geojson">dipp-coastlines.geojson</a> (GeoJSON, about 37 KB)</p>
+<p><a href="/data/dipp-coastlines.geojson">dipp-coastlines.geojson</a> (GeoJSON, about 27 KB)</p>
 <p>It has one feature per crossing, each a set of land shapes:</p>
 <ul>
 <li><strong>channel</strong>: the Strait of Dover, from Dover to Cap Gris-Nez</li>
@@ -44,8 +44,8 @@ the result here under the same licence.</p>
 
 <h2>How it was made</h2>
 <p>We took the OpenStreetMap coastline (<code>natural=coastline</code>) inside a box around each crossing and turned it into
-land shapes. Small islands are left out, and piers and harbour walls thinner than about 130 metres (35 metres around San
-Francisco) are removed. The shapes are then simplified. They are good for a picture, not for navigation.</p>
+land shapes. Small islands are left out, piers and harbour walls thinner than about 130 metres (35 metres around San
+Francisco) are removed, and harbours with narrow mouths are filled in. The shapes are then simplified. They are good for a picture, not for navigation.</p>
 
 <h2>Licence</h2>
 <p>Map data © OpenStreetMap contributors. This data is available under the
