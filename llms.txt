@@ -22,3 +22,31 @@ Swingbell is an iPhone and Apple Watch app for the 10,000 kettlebell swing chall
 - [A 10,000 swing plan for beginners](https://bytehood.com/swingbell/guides/kettlebell-swing-plan-for-beginners/)
 - [How to track the 10,000 swing challenge with Swingbell](https://bytehood.com/swingbell/guides/track-10000-swings-with-swingbell/)
 - [Using Swingbell on Apple Watch](https://bytehood.com/swingbell/guides/swingbell-apple-watch/)
+
+## Battery Alarm
+
+Battery Alarm (App Store name: Battery Phone Guard + Widget) is an iPhone app that rings when the battery reaches the charge level you choose, such as 80%, so you know when to unplug. Stopping around 80% instead of sitting at 100% reduces lithium-ion battery wear. iPhone doesn't let apps stop charging, so Battery Alarm alerts you rather than cutting power; on iPhone 15 and later Apple also offers a built-in charge limit. Free: the charge alarm at any level, built-in sounds, Home Screen widgets, and an Apple Watch app with a complication that shows the iPhone's battery percentage. Battery Alarm Pro (monthly, yearly or one-time lifetime) adds automatic start when you plug in (via a Shortcuts automation), a Lock Screen Live Activity, a time-to-limit estimate, charging history, iOS system and custom sounds, and removes ads. No account. iOS 15 or later; 16 languages.
+
+- [Battery Alarm app page](https://bytehood.com/batteryalarm/): features, pricing and FAQ
+- [Battery Alarm on the App Store](https://apps.apple.com/app/id6472619156)
+- [Privacy policy](https://bytehood.com/app-store-privacy-policy.html)
+
+## iPhone battery guides
+
+- [How to Stop Your iPhone Charging at 80%](https://bytehood.com/batteryalarm/guides/stop-iphone-charging-at-80/)
+- [Is Charging Your iPhone to 100% Bad?](https://bytehood.com/batteryalarm/guides/is-charging-to-100-bad/)
+- [The 20–80% Battery Rule, Explained](https://bytehood.com/batteryalarm/guides/20-80-battery-rule/)
+- [iPhone 80% Limit vs Optimized Battery Charging](https://bytehood.com/batteryalarm/guides/80-limit-vs-optimized-battery-charging/)
+- [Is It Bad to Charge Your iPhone Overnight?](https://bytehood.com/batteryalarm/guides/charging-iphone-overnight/)
+- [iPhone Battery Health Explained](https://bytehood.com/batteryalarm/guides/iphone-battery-health/)
+- [How Heat Damages Your iPhone Battery](https://bytehood.com/batteryalarm/guides/heat-and-iphone-battery/)
+- [Does Fast Charging Damage Your iPhone Battery?](https://bytehood.com/batteryalarm/guides/fast-charging-battery-health/)
+- [How to Make Your iPhone Battery Last Longer](https://bytehood.com/batteryalarm/guides/make-iphone-battery-last-longer/)
+
+## Battery Alarm how-tos
+
+- [How to Set Up Battery Alarm](https://bytehood.com/batteryalarm/guides/set-up-battery-alarm/)
+- [Start Battery Alarm Automatically When You Plug In](https://bytehood.com/batteryalarm/guides/auto-start-battery-alarm/)
+- [See Your iPhone Battery on Your Apple Watch](https://bytehood.com/batteryalarm/guides/iphone-battery-on-apple-watch/)
+- [Battery Alarm Widgets and Lock Screen Live Activity](https://bytehood.com/batteryalarm/guides/lock-screen-and-widgets/)
+- [Battery Alarm Not Ringing? How to Fix It](https://bytehood.com/batteryalarm/guides/battery-alarm-not-ringing/)
