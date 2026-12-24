@@ -1,0 +1,24 @@
+# Bytehood
+
+> Bytehood Ltd is a small UK studio that makes focused iPhone and Apple Watch apps. Contact: support@bytehood.com
+
+## Swingbell
+
+Swingbell is an iPhone and Apple Watch app for the 10,000 kettlebell swing challenge. It splits the challenge into short guided workouts in sets of 10, 15, 25 and 50, tells you how many swings to do, starts a rest timer when you tap to log a set, and shows a finish date that moves if you miss a day. The Apple Watch app runs workouts from the wrist without the phone. The first 1,000 swings are free; Swingbell Pro is a one-time purchase (no subscription) that adds unlimited swings, a training calendar and charts, heart rate and swing counting (beta) on Apple Watch, Apple Health, reminders and widgets. No account and no ads.
+
+- [Swingbell app page](https://bytehood.com/swingbell/): features, pricing and FAQ
+- [Swingbell on the App Store](https://apps.apple.com/app/id6846719602)
+- [Privacy policy](https://bytehood.com/privacy/swingbell/)
+
+## Swingbell guides
+
+- [The 10,000 kettlebell swing challenge: complete guide](https://bytehood.com/swingbell/guides/10000-kettlebell-swing-challenge/)
+- [How to do a kettlebell swing](https://bytehood.com/swingbell/guides/how-to-do-a-kettlebell-swing/)
+- [What size kettlebell should I get?](https://bytehood.com/swingbell/guides/what-size-kettlebell/)
+- [7 common kettlebell swing mistakes](https://bytehood.com/swingbell/guides/kettlebell-swing-mistakes/)
+- [Kettlebell swing benefits and muscles worked](https://bytehood.com/swingbell/guides/kettlebell-swing-benefits/)
+- [Russian vs American kettlebell swing](https://bytehood.com/swingbell/guides/russian-vs-american-kettlebell-swing/)
+- [How long to rest between kettlebell swing sets](https://bytehood.com/swingbell/guides/rest-between-kettlebell-sets/)
+- [A 10,000 swing plan for beginners](https://bytehood.com/swingbell/guides/kettlebell-swing-plan-for-beginners/)
+- [How to track the 10,000 swing challenge with Swingbell](https://bytehood.com/swingbell/guides/track-10000-swings-with-swingbell/)
+- [Using Swingbell on Apple Watch](https://bytehood.com/swingbell/guides/swingbell-apple-watch/)
